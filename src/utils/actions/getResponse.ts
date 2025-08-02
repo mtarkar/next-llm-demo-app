@@ -4,8 +4,8 @@ import OpenAI from "openai";
 export const getResponse = async () => {
 
     const openai = new OpenAI({
-        baseURL: process.env.DEEPSEEK_API_BASE_URL || 'https://api.deepseek.com',
-        apiKey: process.env.DEEPSEEK_API_KEY
+        baseURL: process.env.API_BASE_URL,
+        apiKey: process.env.API_KEY
     });
 
     const completion = await openai.chat.completions.create({
